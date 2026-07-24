@@ -748,8 +748,8 @@ body{
     position:absolute;
     right:15px;
     top:15px;
-    width:32px;
-    height:32px;
+    width:31px;
+    height:31px;
     border:1px solid #ddd;
     border-radius:50%;
     display:flex;
